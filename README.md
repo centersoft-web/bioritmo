@@ -219,3 +219,22 @@ Atualizações no projeto podem exigir a atualização da versão do cache do se
 ## Aviso
 
 > Este projeto é uma demonstração educacional desenvolvida para estudos de HTML, CSS e JavaScript. A empresa mencionada é fictícia e qualquer semelhança com empresas reais é mera coincidência.
+
+<!-- IA-README:INICIO -->
+<!-- codigo-sha256: 349b550dfab11b1a -->
+## Documentacao automatica
+
+### Resumo
+O projeto "Bio-Check" consiste em aplicações web em HTML/JavaScript voltadas para o cálculo, visualização gráfica e tabular de ciclos biológicos (físico, emocional, intelectual, espiritual, intuitivo e financeiro) com base em datas de nascimento e de referência. Nota: Como os arquivos apresentados encontram-se incompletos (com trechos omitidos), a análise pode não abranger 100% da lógica original.
+
+### Funcionalidades
+- **Cálculo de Ciclos:** Processamento de múltiplos ciclos baseados em fórmulas senoidais (ex: 23, 28, 33, 38 e 53 dias).
+- **Gráficos Interativos:** Exibição dos ciclos em elemento `<canvas>` com suporte a navegação por arraste (mouse) e botões de controle temporal.
+- **Detecção de Instabilidade:** Identificação visual de dias críticos (pontos próximos a zero).
+- **Geração de Tabelas e Relatórios:** Listagem detalhada dos percentuais de cada ciclo por período.
+
+### Tecnologias
+- HTML5 (com marcação estrutural e elementos `<canvas>`).
+- CSS3 (estilização responsiva, variáveis CSS e design escuro).
+- JavaScript (manipulação do DOM, funções matemáticas trigonométricas e eventos de mouse/tempo).
+<!-- IA-README:FIM -->
